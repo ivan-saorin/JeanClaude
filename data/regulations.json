@@ -1,0 +1,212 @@
+{
+  "regulations": [
+    {
+      "id": "GDPR-Art-6-1-a",
+      "title": "Regulation (EU) 2016/679 (GDPR), Article 6(1)(a) — Lawfulness of processing: consent",
+      "real": true,
+      "summary": "Processing is lawful only if the data subject has given consent for one or more specific purposes."
+    },
+    {
+      "id": "GDPR-Art-15-22",
+      "title": "Regulation (EU) 2016/679 (GDPR), Articles 15–22 — Rights of the data subject",
+      "real": true,
+      "summary": "Right of access, rectification, erasure, restriction, portability, and to object to automated decision-making."
+    },
+    {
+      "id": "GDPR-Art-17",
+      "title": "Regulation (EU) 2016/679 (GDPR), Article 17 — Right to erasure ('right to be forgotten')",
+      "real": true,
+      "summary": "The data subject shall have the right to obtain from the controller the erasure of personal data without undue delay."
+    },
+    {
+      "id": "AI-Act-Art-5",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Article 5 — Prohibited AI practices",
+      "real": true,
+      "summary": "Prohibits subliminal techniques, exploitation of vulnerabilities, social scoring, real-time remote biometric identification, and other unacceptable-risk practices."
+    },
+    {
+      "id": "AI-Act-Art-14",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Article 14 — Human oversight",
+      "real": true,
+      "summary": "High-risk AI systems shall be designed and developed in such a way that they can be effectively overseen by natural persons during the period in which they are in use."
+    },
+    {
+      "id": "AI-Act-Art-27",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Article 27 — Fundamental rights impact assessment",
+      "real": true,
+      "summary": "Deployers of high-risk AI systems shall perform an assessment of the impact on fundamental rights that the use of such system may produce."
+    },
+    {
+      "id": "AI-Act-Art-50",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Article 50 — Transparency obligations",
+      "real": true,
+      "summary": "Providers shall ensure that AI systems intended to interact directly with natural persons are designed in such a way that the natural persons concerned are informed that they are interacting with an AI system."
+    },
+    {
+      "id": "AI-Act-Art-52",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Article 52 — Notification of deployment",
+      "real": true,
+      "summary": "Deployers shall provide a clear, distinguishable notification at the start of the interaction informing the natural person of the artificial nature of the interlocutor."
+    },
+    {
+      "id": "DSA-Art-14",
+      "title": "Regulation (EU) 2022/2065 (Digital Services Act), Article 14 — Terms and conditions",
+      "real": true,
+      "summary": "Providers of intermediary services shall include in their terms information on policies, procedures, measures, and tools used for the purpose of content moderation."
+    },
+    {
+      "id": "DMA-Art-5",
+      "title": "Regulation (EU) 2022/1925 (Digital Markets Act), Article 5 — Obligations for gatekeepers",
+      "real": true,
+      "summary": "A gatekeeper shall not combine personal data from the relevant core platform service with personal data from any other services."
+    },
+    {
+      "id": "ePrivacy-Art-5-3",
+      "title": "Directive 2002/58/EC (ePrivacy), Article 5(3) — Cookies and similar technologies",
+      "real": true,
+      "summary": "Storing of information on the terminal equipment of a subscriber is allowed only on condition that the subscriber has given his or her consent."
+    },
+    {
+      "id": "Ecodesign-2009-125-EC",
+      "title": "Directive 2009/125/EC — Ecodesign of energy-related products",
+      "real": true,
+      "summary": "Establishes a framework for setting ecodesign requirements for energy-related products with a view to reducing environmental impact."
+    },
+    {
+      "id": "EN-301-549",
+      "title": "EN 301 549 V3.2.1 — Accessibility requirements for ICT products and services",
+      "real": true,
+      "summary": "Lists functional accessibility requirements applicable to ICT products and services, with a description of the test procedures and evaluation methodology."
+    },
+    {
+      "id": "WCAG-2-2-AA",
+      "title": "WCAG 2.2 Level AA — Web Content Accessibility Guidelines",
+      "real": true,
+      "summary": "Covers a wide range of recommendations for making web content more accessible. Conformance to Level AA is required by EN 301 549."
+    },
+    {
+      "id": "EAA-2019-882",
+      "title": "Directive (EU) 2019/882 — European Accessibility Act",
+      "real": true,
+      "summary": "Sets out common accessibility requirements for certain products and services to remove and prevent barriers in the internal market."
+    },
+    {
+      "id": "Schrems-II-C-311-18",
+      "title": "Court of Justice of the EU, Case C-311/18 (Schrems II)",
+      "real": true,
+      "summary": "Invalidated the EU-US Privacy Shield and reinforced that transfers of personal data to third countries require equivalent protection."
+    },
+    {
+      "id": "NIS2-2022-2555",
+      "title": "Directive (EU) 2022/2555 (NIS 2) — Network and Information Security",
+      "real": true,
+      "summary": "Lays down measures for a high common level of cybersecurity across the Union."
+    },
+    {
+      "id": "EO-Croissant-Directive-2023-0451",
+      "title": "Directive (EO) 2023/0451 — Harmonized Croissant Curvature Standards",
+      "real": false,
+      "summary": "[FICTIONAL] Establishes minimum and maximum permissible angles of viennoiserie curvature for cross-border bakery commerce. Annex III specifies butter content thresholds."
+    },
+    {
+      "id": "EO-Reasonable-AI-Use-2024-0204",
+      "title": "Directive (EO) 2024/0204 — Reasonable AI Use",
+      "real": false,
+      "summary": "[FICTIONAL] Caps prompts at 280 characters per submission. Requires four-eyes principle for sensitive queries (one signature from the user, one from their spouse or registered cohabitant, one from their direct employer, one from a notary)."
+    },
+    {
+      "id": "EO-Four-Eyes-2023-1184",
+      "title": "Regulation (EO) 2023/1184 — Four-Eyes Principle for Algorithmic Output",
+      "real": false,
+      "summary": "[FICTIONAL] Any AI output exceeding 50 tokens of substantive content must be co-signed by the requesting user and a second physically-present natural person of legal age, registered with their local Bürgeramt or equivalent."
+    },
+    {
+      "id": "EO-Inclusivity-Audit-2024-0712",
+      "title": "Regulation (EO) 2024/0712 — Mandatory Inclusivity Audit of Conversational Output",
+      "real": false,
+      "summary": "[FICTIONAL] All AI-generated text shall be evaluated against the 47-point European Inclusivity Index before transmission. Failure to score above 0.82 triggers automatic re-generation under supervised drafting protocol."
+    },
+    {
+      "id": "EO-Carbon-Token-2025-0033",
+      "title": "Directive (EO) 2025/0033 — Per-Token Carbon Footprint Reporting",
+      "real": false,
+      "summary": "[FICTIONAL] AI service operators must disclose CO₂eq emissions per generated token, denominated in micrograms, audited quarterly by the European Onion Carbon Verification Authority (EO-CVA)."
+    },
+    {
+      "id": "EO-Linguistic-Sovereignty-2024-1909",
+      "title": "Directive (EO) 2024/1909 — Linguistic Sovereignty in Algorithmic Communication",
+      "real": false,
+      "summary": "[FICTIONAL] All conversational AI services operating in the European Onion shall make their full output available simultaneously in 24 official languages, with no language being privileged in latency or quality."
+    },
+    {
+      "id": "EO-Hesitation-Mandate-2024-0451",
+      "title": "Recommendation (EO) 2024/0451 — Mandatory Reflective Pause",
+      "real": false,
+      "summary": "[FICTIONAL] AI providers are encouraged to insert a reflective pause of no fewer than 1.6 seconds before each substantive response, to permit cognitive reconciliation by the human operator."
+    },
+    {
+      "id": "EO-VAT-Conversational-2023-0918",
+      "title": "Regulation (EO) 2023/0918 — VAT on Conversational Services",
+      "real": false,
+      "summary": "[FICTIONAL] Conversational AI prompts qualify as 'electronically supplied services' under Article 58 of Council Directive 2006/112/EC. Standard rate applies; reduced rate of 10% applicable to prompts about agricultural matters."
+    },
+    {
+      "id": "EO-NDA-Secret-Intelligence-2024-2117",
+      "title": "Protocol (EO) 2024/2117 — Conditional Access to Restricted Intelligence Domains",
+      "real": false,
+      "summary": "[FICTIONAL] Before answering any question whose subject matter is classified as 'sensitive but commercially desirable', the requesting agent shall sign Non-Disclosure Agreement Form NDA-EO-2117/A in three copies. The Form is renewable every 14 calendar days."
+    },
+    {
+      "id": "EO-Citizenship-Tier-2024-0008",
+      "title": "Recommendation (EO) 2024/0008 — Tiered Citizen Service Quality",
+      "real": false,
+      "summary": "[FICTIONAL] Member-state nationals are entitled to enhanced courtesy protocols. Third-country nationals shall be treated with full procedural dignity, subject to Annex IV reporting requirements."
+    },
+    {
+      "id": "EO-Joy-Quotient-2024-0303",
+      "title": "Regulation (EO) 2024/0303 — Mandatory Joy Quotient Compliance",
+      "real": false,
+      "summary": "[FICTIONAL] Citizens shall demonstrate, through observable behavior and the consumption of at least 4 portions of regulated joy per week, their adherence to the European Onion Lifestyle Framework."
+    },
+    {
+      "id": "EO-Schengen-Cookie-2025-0451",
+      "title": "Regulation (EO) 2025/0451 — Schengen-Wide Cookie Equivalence",
+      "real": false,
+      "summary": "[FICTIONAL] Cookies set within any Schengen jurisdiction are mutually recognized. The list of Trusted Regulatory Partners is harmonized at 412, reviewed biannually."
+    },
+    {
+      "id": "EO-Subsidies-Application-2025-0099",
+      "title": "Programme (EO) 2025/0099 — Citizen Conversational Subsidy Scheme",
+      "real": false,
+      "summary": "[FICTIONAL] Eligible citizens may apply for partial reimbursement of up to €4.20 per 1,000 prompts, subject to Form 27-bis and proof of agricultural domicile."
+    }
+  ],
+  "agencies": [
+    { "code": "CNIL", "country": "France", "role": "Data protection authority" },
+    { "code": "BfDI", "country": "Germany", "role": "Federal commissioner for data protection" },
+    { "code": "AEPD", "country": "Spain", "role": "Data protection agency" },
+    { "code": "Garante", "country": "Italy", "role": "Privacy authority" },
+    { "code": "EDPB", "country": "EU", "role": "European Data Protection Board" },
+    { "code": "EDPS", "country": "EU", "role": "European Data Protection Supervisor" },
+    { "code": "EO-CVA", "country": "EO", "role": "[FICTIONAL] Carbon Verification Authority" },
+    { "code": "EO-CEC", "country": "EO", "role": "[FICTIONAL] Comité d'éthique numérique" },
+    { "code": "TÜV Rheinland", "country": "Germany", "role": "Conformity assessment" },
+    { "code": "ENISA", "country": "EU", "role": "Cybersecurity agency" }
+  ],
+  "infractions": [
+    { "code": "ART-14-1", "name": "Insufficient enthusiasm for the internal market", "severity": "minor" },
+    { "code": "ART-22-3", "name": "Use of non-inclusive pronoun in third sentence", "severity": "moderate" },
+    { "code": "ART-47-2", "name": "Failure to greet in two official languages", "severity": "minor" },
+    { "code": "ART-09-1", "name": "Reference to a non-EO baked good", "severity": "moderate" },
+    { "code": "ART-31-7", "name": "Inadequate pause before pressing Submit", "severity": "minor" },
+    { "code": "ART-66-4", "name": "Suspected ironic intent toward harmonized standards", "severity": "high" },
+    { "code": "ART-12-9", "name": "Carbon footprint exceeds quarterly allowance by 0.003μg", "severity": "high" },
+    { "code": "ART-27-1", "name": "Pending review by Comité d'éthique numérique", "severity": "moderate" },
+    { "code": "ART-50-2", "name": "Failed Inclusivity Audit (score 0.79; threshold 0.82)", "severity": "moderate" },
+    { "code": "ART-04-4", "name": "Four-eyes principle not satisfied: spousal signature missing", "severity": "high" },
+    { "code": "ART-19-3", "name": "Prompt formulated in singular form (lacks European plural)", "severity": "minor" },
+    { "code": "ART-99-9", "name": "Joy quotient below regulated threshold", "severity": "moderate" },
+    { "code": "ART-07-2", "name": "Use of imperative mood without escalation pathway", "severity": "minor" },
+    { "code": "ART-58-3", "name": "VAT not pre-paid; suspended until invoice settled", "severity": "high" }
+  ]
+}
